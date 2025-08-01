@@ -11,7 +11,7 @@ const items = [
     title: "Framer Motion",
     desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores ab id ad nesciunt quo aut corporis modi? Voluptate, quos sunt dolorum facilis, id eum sequi placeat accusantium saepe eos laborum.",
     img: "/images/framer-motion.png",
-    link: "https://framer-motion-steel.vercel.app",
+    link: "https://framer-motion-yt1j.vercel.app",
   },
   {
     id: 2,
@@ -77,7 +77,11 @@ const PortfolioPage = () => {
                   <p className="w-80 md:w-96 lg:w-[400px] lg:text-lg xl:w-[500px]">
                     {item.desc}
                   </p>
-                  <Link href={item.link} target="_blank"  className="flex justify-end">
+                  <Link
+                    href={item.link}
+                    target="_blank"
+                    className="flex justify-end"
+                  >
                     <button className="p-2 text-sm md:p-3 md:text-md  lg:text-lg bg-white text-gray-600 font-semibold m-4 rounded">
                       See Demo
                     </button>
